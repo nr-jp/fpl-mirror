@@ -1,6 +1,6 @@
 {
   "_doc": "What the manager has actually executed for the UPCOMING gameweek. The FPL API does not expose upcoming-GW transfers or an active chip until the deadline passes, so every session reads this file before deciding whether an instruction is still pending. Written by the analyst from the manager's confirmation. Clear after the deadline passes and the mirror's entry data catches up.",
   "gw": 13,
-  "pending_instruction": "GW13 (1 Dec 07:50 UTC): OUT Vuskovic (BHA) sell 5.2. IN Silva (BOU) 5.1. 1 FT, no hit, ITB 0.5. No chip. Captain Haaland (MCI), VC Isak (LIV). XI 3-4-3: Trafford; Gabriel, Silva, Calafiori; Tavernier, Wirtz, Groß, Gomez; Haaland, Isak, Barry. Bench 1) Davis 2) Diop 3) Mbeumo, GK Leno. Deadline Tue 1 Dec 18:30 UTC. Not yet confirmed by the manager.",
+  "pending_instruction": "GW13 (1 Dec, revised after the manager's challenge on Mbeumo): OUT Vuskovic (BHA) sell 5.2. IN Silva (BOU) 5.1. 1 FT, no hit, ITB 0.5. No chip. Captain Haaland (MCI), VC Isak (LIV). XI 3-4-3: Trafford; Gabriel, Silva, Calafiori; Tavernier, Wirtz, Groß, Mbeumo; Haaland, Isak, Barry. Bench 1) Gomez 2) Davis 3) Diop, GK Leno. Deadline Tue 1 Dec 18:30 UTC. Not yet confirmed by the manager.",
   "note": "Cleared to gw 13 on 1 Dec 07:45 UTC. GW12 verified against picks/gw12.json, transfers.json and history.json: Wirtz (LIV) 7.5 and Isak (LIV) 9.4 in for B.Fernandes (MUN) 11.6 and McBurnie (HUL) 5.5 at 16:30 UTC 27 Nov, 2 FTs, no hit, no chip, Tavernier (C) 10 x2, Haaland (VC), 52 points, bench 14. FTs for GW13: 1. ITB 0.4."
 }

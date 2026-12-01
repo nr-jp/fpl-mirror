@@ -30,8 +30,27 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      # 1 Dec 2026: the full element-summary pull only ran when a slot landed in the 04:xx UTC hour.
+      # The scheduler skipped that hour three days running, so 265 of 578 summaries carried stale
+      # GW12 rows (0 minutes for players who played 90). Now: full pull whenever the last one is
+      # more than 20 hours old, or when trigger/ping contains the word FULL (once per ping).
+      - name: Decide full pull
+        run: |
+          last=$(cat data/derived/last_full.txt 2>/dev/null || echo 0)
+          now=$(date -u +%s)
+          if [ $((now - last)) -gt 72000 ]; then
+            echo "FULL=1" >> "$GITHUB_ENV"
+          elif grep -q FULL trigger/ping 2>/dev/null && [ "$(cat trigger/ping)" != "$(cat data/derived/last_full_ping.txt 2>/dev/null)" ]; then
+            echo "FULL=1" >> "$GITHUB_ENV"
+          fi
       - name: Fetch FPL API
         run: python mirror.py
+      - name: Mark full pull
+        run: |
+          if [ "$FULL" = "1" ]; then
+            date -u +%s > data/derived/last_full.txt
+            cp trigger/ping data/derived/last_full_ping.txt 2>/dev/null || true
+          fi
       - name: Commit
         run: |
           git config user.name "fpl-mirror"

@@ -1,9 +1,9 @@
 {
   "_doc": "element id (string) -> {p_start_next, p_start_later, out_until_gw, note}. Minutes judgments the FPL flag does not carry. Remove when expired.",
   "391": {
-    "p_start_next": 0.8,
-    "p_start_later": 0.7,
-    "note": "Gvardiol (MCI): 78 min GW9, predicted to start at NFO (False 9, 5 Nov) but FFS 'Rest' flag; shares with O'Reilly. Not ours. Set 5 Nov."
+    "p_start_next": 0.6,
+    "p_start_later": 0.6,
+    "note": "Gvardiol (MCI): 45, 12 (sub) and 90 minutes in GW10-12; every predicted XI v LEE starts him at left-back (SI, Racing Post, Stats Zone, 1 Dec) but he shares with O'Reilly. Not ours. Reviewed 1 Dec."
   },
   "12": {
     "p_start_next": 0.0,
@@ -12,28 +12,28 @@
     "note": "Saka (ARS): thigh. FPL 20 Nov 'Expected back 20 Dec' (GW17). Arteta 20 Nov: 'looks like it's going to be an eight-week injury'. Not ours (sold GW9). Set 30 Oct, reviewed 21 Nov."
   },
   "173": {
-    "p_start_next": 0.5,
-    "p_start_later": 0.9,
-    "note": "Thomas (COV): calf, 0 min GW9, FPL 50%. Everton FC 5 Nov: 'late fitness check' for Fri. Not ours. Set 5 Nov."
+    "p_start_next": 0.6,
+    "p_start_later": 0.7,
+    "note": "Thomas (COV): 0, 0, 90, 90 minutes GW9-12, flag clear. Not ours. Reviewed 1 Dec."
   },
   "31": {
-    "p_start_next": 0.6,
+    "p_start_next": 0.7,
     "p_start_later": 0.5,
-    "note": "Konsa (ARS): Saliba 'ready' (Arteta 20 Nov) but False 9 predicts Konsa keeps his place at NEW; shares with Saliba from here. Not ours. Set 5 Nov, reviewed 21 Nov."
+    "note": "Konsa (ARS): 90 v MCI GW12; six of eight predicted XIs at BRE start him; Saliba due first minutes 'in the next few matches', likely off the bench first (Brit Brief 1 Dec). Not ours. Reviewed 1 Dec."
   },
   "8": {
-    "p_start_next": 0.95,
-    "p_start_later": 0.95,
-    "note": "Calafiori (ARS): model reads GW8's 22-min injury exit as a .75; cleared to 100% 1 Nov, 90 at LIV GW9, rested (bench, 0 min) v Slavia 4 Nov, predicted to start v HUL (False 9 2 Nov, arsenalcore 5 Nov). Ours. Set 5 Nov."
-  },
-  "426": {
-    "p_start_next": 0.4,
-    "p_start_later": 0.9,
-    "note": "B.Fernandes (MUN): virus, missed training Fri 27 Nov. Pochettino: 'we don't know', 'we will not take any risks', call on Sat morning (manutd.com, Sports Mole). FPL 75%. 90 min and two goals at Sporting Wed 25 Nov. Ours until the GW12 instruction is executed. Set 27 Nov."
+    "p_start_next": 0.65,
+    "p_start_later": 0.85,
+    "note": "Calafiori (ARS): booked and taken off at half-time v MCI GW12 (Hincapie on, did well). Predicted XIs at BRE split 5 to 3 for Calafiori (Racing Post, FFPundit 60%, tips.gg, ratingbet, mrfixit, statz for; SI, Ladbrokes, Yahoo for Hincapie). FourFourTwo: minutes risk through the congested run (TOT, Real Madrid next). Ours. Set 5 Nov, cut 1 Dec."
   },
   "427": {
-    "p_start_next": 0.9,
-    "p_start_later": 0.9,
-    "note": "Mbeumo (MUN): started at LIV GW11, off after 21 min (API starts 1, minutes 21; Yoro sent off early, likely tactical). Started at Sporting Wed 25 Nov; every predicted XI v BRE starts him (Sports Mole, AOL, False 9). Ours. Set 21 Nov, reviewed 27 Nov."
+    "p_start_next": 0.5,
+    "p_start_later": 0.55,
+    "note": "Mbeumo (MUN): BENCHED v BRE GW12 by Pochettino, tactical ('more pace and energy on the wings', Dorgu and Amad started), on at half-time in a 0-4. Off after 21 min GW11. Two signals in two league games under the new manager (lesson 24). FourFourTwo 30 Nov: 'minutes nowhere near as secure', sell. Yahoo 1 Dec expects a recall at NEW. Ours. Set 21 Nov, cut 1 Dec."
+  },
+  "504": {
+    "p_start_next": 0.4,
+    "p_start_later": 0.85,
+    "note": "Vuskovic (BHA): ankle, off 43 min v NEW GW12 (stood on). Hurzeler: 'It doesn't look great'. FPL 75%. Predicted XIs at BOU Wed split (Sports Mole in, PL News Now out: Struijk + Svoboda). No pre-match word from Hurzeler at 07:40 UTC 1 Dec. Dunk also a doubt, Boscagli banned. Ours until the GW13 instruction is executed. Set 1 Dec."
   }
 }

@@ -22,18 +22,28 @@
     "note": "Konsa (ARS): 90 v MCI GW12; six of eight predicted XIs at BRE start him; Saliba due first minutes 'in the next few matches', likely off the bench first (Brit Brief 1 Dec). Not ours. Reviewed 1 Dec."
   },
   "8": {
-    "p_start_next": 0.65,
-    "p_start_later": 0.85,
-    "note": "Calafiori (ARS): booked and taken off at half-time v MCI GW12 (Hincapie on, did well). Predicted XIs at BRE split 5 to 3 for Calafiori (Racing Post, FFPundit 60%, tips.gg, ratingbet, mrfixit, statz for; SI, Ladbrokes, Yahoo for Hincapie). FourFourTwo: minutes risk through the congested run (TOT, Real Madrid next). Ours. Set 5 Nov, cut 1 Dec."
+    "p_start_next": 0.75,
+    "p_start_later": 0.8,
+    "note": "Calafiori (ARS): unused sub at BRE GW13 (Hincapie 90), 45 min GW12. Six of six predicted XIs at TOT recall him (Racing Post, arsenalcore 'rested for this', 3addedminutes, arsenalstation, football-talk, 4th Official; Yahoo/SB 'expect Calafiori, would not be surprised by Hincapie'). Real Madrid midweek after. Ours until the GW14 instruction is executed. Set 5 Nov, cut 1 Dec, reviewed 5 Dec."
   },
   "427": {
-    "p_start_next": 0.75,
-    "p_start_later": 0.65,
-    "note": "Mbeumo (MUN): benched v BRE GW12 (tactical), on at half-time and created 6 chances. Off after 21 min GW11. All eight predicted XIs at NEW recall him on the right (SI, Extra Time Talk, Ladbrokes, Khel Now, PL News Now, False 9, Brit Brief, Stats Zone, 30 Nov to 1 Dec); Stats Zone: 'would be a surprise' if not. FourFourTwo: minutes less secure under Pochettino, sell. Ours. Set 21 Nov; cut to .50 on 1 Dec without reading the NEW predicted XIs, corrected to .75 / .65 the same day on the manager's challenge."
+    "p_start_next": 0.65,
+    "p_start_later": 0.6,
+    "note": "Mbeumo (MUN): benched GW12 and GW13 by Pochettino (45 min as a sub both times, assist at NEW). Pochettino 4 Dec: 'our decision to pick the starting XI' on form and training. Every predicted XI v COV (h) recalls him (SI, Standard, Football Faithful, False 9) but all eight did before NEW and were wrong. Ours. Reviewed 5 Dec."
   },
-  "504": {
-    "p_start_next": 0.4,
-    "p_start_later": 0.85,
-    "note": "Vuskovic (BHA): ankle, off 43 min v NEW GW12 (stood on). Hurzeler: 'It doesn't look great'. FPL 75%. Predicted XIs at BOU Wed split (Sports Mole in, PL News Now out: Struijk + Svoboda). No pre-match word from Hurzeler at 07:40 UTC 1 Dec. Dunk also a doubt, Boscagli banned. Ours until the GW13 instruction is executed. Set 1 Dec."
+  "68": {
+    "p_start_next": 0.85,
+    "p_start_later": 0.95,
+    "note": "Tavernier (BOU): 28 min as a sub v BHA GW13, illness in the camp, not an injury. Expected to start v HUL (h) (WhoScored, premierleague.com, Sun, Particle 4-5 Dec). No flag. Ours. Set 5 Dec, remove after GW14."
+  },
+  "379": {
+    "p_start_next": 0.85,
+    "p_start_later": 0.95,
+    "note": "Isak (LIV): started all four since the break, 90 on Wed. Iraola 4 Dec: workload question applies to 'all the players', rotation planned for CHE (a) Sat 12:30. Six predicted XIs start him (Yahoo, SI, 4th Official, Football Faithful, Standard, Rotowire); This Is Anfield and premierleague.com float Koumas. Ours. Set 5 Dec, remove after GW14."
+  },
+  "411": {
+    "p_start_next": 0.95,
+    "p_start_later": 1.0,
+    "note": "Haaland (MCI): Maresca 4 Dec hinted at changes ('we have so many games'), Semenyo back as an alternative; seven of seven predicted XIs at BRE start him (SI, Football Faithful x2, cityxtra, Standard, AOL, khanlist). Ours. Set 5 Dec, remove after GW14."
   }
 }

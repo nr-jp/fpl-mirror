@@ -868,3 +868,6 @@ ts,id,web_name,team,status_from,status_to,chance_from,chance_to,news_from,news_t
 2026-12-06T18:12:34Z,533,Mukiele,SUN,d,a,75,100,Leg injury - 75% chance of playing,,2026-12-02T21:30:06.432169Z
 2026-12-06T21:47:22Z,432,Mainoo,MUN,a,d,100,75,,Illness - 75% chance of playing,2026-12-06T21:00:06.667965Z
 2026-12-06T21:47:22Z,514,Tel,TOT,i,i,0,0,Ankle injury - Expected back 6 Dec,Ankle injury - Unknown return date,2026-11-07T18:30:09.104275Z
+2026-12-07T15:05:04Z,419,Martinez,MUN,a,d,100,75,,Unspecified injury - 75% chance of playing,2026-12-07T15:00:06.115927Z
+2026-12-07T15:05:04Z,420,Yoro,MUN,d,i,50,0,Hamstring injury - 50% chance of playing,Hamstring injury - Unknown return date,2026-12-05T17:00:06.700257Z
+2026-12-07T15:05:04Z,423,Shaw,MUN,d,d,50,75,Unspecified injury - 50% chance of playing,Unspecified injury - 75% chance of playing,2026-12-05T22:30:06.051830Z

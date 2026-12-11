@@ -1,6 +1,6 @@
 {
-  "_doc": "What the manager has actually executed for the UPCOMING gameweek. The FPL API does not expose upcoming-GW transfers or an active chip until the deadline passes, so every session reads this file before deciding whether an instruction is still pending. Written by the analyst from the manager's confirmation. Clear after the deadline passes and the mirror's entry data catches up.",
-  "gw": 14,
-  "pending_instruction": "GW14 (5 Dec, about 09:36 UTC): OUT Calafiori (ARS) sell 5.6. IN Hill (BOU) 5.8. 1 FT, no hit, ITB 0.3. No chip. Captain Haaland (MCI), VC Tavernier (BOU). XI 3-4-3: Trafford; Gabriel, Silva, Hill; Tavernier, Wirtz, Groß, Mbeumo; Haaland, Isak, Barry. Bench 1) Gomez 2) Diop 3) Davis, GK Leno. Deadline Sat 5 Dec 11:00 UTC. Not yet confirmed by the manager.",
-  "note": "Cleared to gw 14 on 5 Dec 09:35 UTC. GW13 verified against picks/gw13.json, transfers.json and history.json: Silva (BOU) 5.1 in for Vuskovic (BHA) 5.2 at 08:00 UTC 1 Dec, 1 FT, no hit, no chip, Haaland (C) 8 x2, Isak (VC), 55 points, bench 6. FTs for GW14: 1. ITB 0.5."
+ "_doc": "What the manager has actually executed for the UPCOMING gameweek. The FPL API does not expose upcoming-GW transfers or an active chip until the deadline passes, so every session reads this file before deciding whether an instruction is still pending. Written by the analyst from the manager's confirmation. Clear after the deadline passes and the mirror's entry data catches up.",
+ "gw": 15,
+ "pending_instruction": "GW15 (11 Dec ~20:40 UTC): OUT Mbeumo (MUN) sell 7.7, IN Gibbs-White (NFO) 8.0. 1 FT, no hit, ITB 0.0. No chip. C Haaland, VC Isak. XI 3-4-3 Trafford; Gabriel, Silva, Hill; Groß, Gibbs-White, Wirtz, Gomez; Haaland, Isak, Barry. Bench Tavernier, Diop, Davis, GK Leno. Not yet confirmed by the manager.",
+ "note": "Cleared to gw 15 on 11 Dec. GW14 verified: Hill (BOU) 5.8 in for Calafiori (ARS) 5.6 at 09:41 UTC 5 Dec, 1 FT, no hit, no chip, 45 points, bench 7. FTs for GW15: 1. ITB 0.3."
 }

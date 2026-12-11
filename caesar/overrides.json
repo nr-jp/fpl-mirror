@@ -1,49 +1,29 @@
 {
-  "_doc": "element id (string) -> {p_start_next, p_start_later, out_until_gw, note}. Minutes judgments the FPL flag does not carry. Remove when expired.",
-  "391": {
-    "p_start_next": 0.6,
-    "p_start_later": 0.6,
-    "note": "Gvardiol (MCI): 45, 12 (sub) and 90 minutes in GW10-12; every predicted XI v LEE starts him at left-back (SI, Racing Post, Stats Zone, 1 Dec) but he shares with O'Reilly. Not ours. Reviewed 1 Dec."
-  },
-  "12": {
-    "p_start_next": 0.0,
-    "p_start_later": 0.0,
-    "out_until_gw": 17,
-    "note": "Saka (ARS): thigh. FPL 20 Nov 'Expected back 20 Dec' (GW17). Arteta 20 Nov: 'looks like it's going to be an eight-week injury'. Not ours (sold GW9). Set 30 Oct, reviewed 21 Nov."
-  },
-  "173": {
-    "p_start_next": 0.6,
-    "p_start_later": 0.7,
-    "note": "Thomas (COV): 0, 0, 90, 90 minutes GW9-12, flag clear. Not ours. Reviewed 1 Dec."
-  },
-  "31": {
-    "p_start_next": 0.7,
-    "p_start_later": 0.5,
-    "note": "Konsa (ARS): 90 v MCI GW12; six of eight predicted XIs at BRE start him; Saliba due first minutes 'in the next few matches', likely off the bench first (Brit Brief 1 Dec). Not ours. Reviewed 1 Dec."
-  },
-  "8": {
-    "p_start_next": 0.75,
-    "p_start_later": 0.8,
-    "note": "Calafiori (ARS): unused sub at BRE GW13 (Hincapie 90), 45 min GW12. Six of six predicted XIs at TOT recall him (Racing Post, arsenalcore 'rested for this', 3addedminutes, arsenalstation, football-talk, 4th Official; Yahoo/SB 'expect Calafiori, would not be surprised by Hincapie'). Real Madrid midweek after. Ours until the GW14 instruction is executed. Set 5 Nov, cut 1 Dec, reviewed 5 Dec."
-  },
-  "427": {
-    "p_start_next": 0.65,
-    "p_start_later": 0.6,
-    "note": "Mbeumo (MUN): benched GW12 and GW13 by Pochettino (45 min as a sub both times, assist at NEW). Pochettino 4 Dec: 'our decision to pick the starting XI' on form and training. Every predicted XI v COV (h) recalls him (SI, Standard, Football Faithful, False 9) but all eight did before NEW and were wrong. Ours. Reviewed 5 Dec."
-  },
-  "68": {
-    "p_start_next": 0.85,
-    "p_start_later": 0.95,
-    "note": "Tavernier (BOU): 28 min as a sub v BHA GW13, illness in the camp, not an injury. Expected to start v HUL (h) (WhoScored, premierleague.com, Sun, Particle 4-5 Dec). No flag. Ours. Set 5 Dec, remove after GW14."
-  },
-  "379": {
-    "p_start_next": 0.85,
-    "p_start_later": 0.95,
-    "note": "Isak (LIV): started all four since the break, 90 on Wed. Iraola 4 Dec: workload question applies to 'all the players', rotation planned for CHE (a) Sat 12:30. Six predicted XIs start him (Yahoo, SI, 4th Official, Football Faithful, Standard, Rotowire); This Is Anfield and premierleague.com float Koumas. Ours. Set 5 Dec, remove after GW14."
-  },
-  "411": {
-    "p_start_next": 0.95,
-    "p_start_later": 1.0,
-    "note": "Haaland (MCI): Maresca 4 Dec hinted at changes ('we have so many games'), Semenyo back as an alternative; seven of seven predicted XIs at BRE start him (SI, Football Faithful x2, cityxtra, Standard, AOL, khanlist). Ours. Set 5 Dec, remove after GW14."
-  }
+ "_doc": "element id (string) -> {p_start_next, p_start_later, out_until_gw, note}. Minutes judgments the FPL flag does not carry. Remove when expired.",
+ "391": {
+  "p_start_next": 0.6,
+  "p_start_later": 0.6,
+  "note": "Gvardiol (MCI): 45, 12 (sub) and 90 minutes in GW10-12; every predicted XI v LEE starts him at left-back (SI, Racing Post, Stats Zone, 1 Dec) but he shares with O'Reilly. Not ours. Reviewed 1 Dec."
+ },
+ "12": {
+  "p_start_next": 0.0,
+  "p_start_later": 0.0,
+  "out_until_gw": 17,
+  "note": "Saka (ARS): thigh. FPL 20 Nov 'Expected back 20 Dec' (GW17). Arteta 20 Nov: 'looks like it's going to be an eight-week injury'. Not ours (sold GW9). Set 30 Oct, reviewed 21 Nov."
+ },
+ "173": {
+  "p_start_next": 0.6,
+  "p_start_later": 0.7,
+  "note": "Thomas (COV): 0, 0, 90, 90 minutes GW9-12, flag clear. Not ours. Reviewed 1 Dec."
+ },
+ "31": {
+  "p_start_next": 0.7,
+  "p_start_later": 0.5,
+  "note": "Konsa (ARS): 90 v MCI GW12; six of eight predicted XIs at BRE start him; Saliba due first minutes 'in the next few matches', likely off the bench first (Brit Brief 1 Dec). Not ours. Reviewed 1 Dec."
+ },
+ "427": {
+  "p_start_next": 0.85,
+  "p_start_later": 0.8,
+  "note": "Mbeumo (MUN): back in the XI GW14 v COV (75 min) after two benchings under Pochettino. One start back, so not 1.0 yet. Ours. Reviewed 11 Dec."
+ }
 }

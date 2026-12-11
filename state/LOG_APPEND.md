@@ -16,7 +16,7 @@ Executed as adopted: Hill (BOU) 5.8 in for Calafiori (ARS) 5.6, 09:41 UTC 5 Dec,
 Player lines: Trafford 2; Hill 1, Gabriel 10 (goal, 2 bonus), Silva 1; Groß 3, Wirtz 2 (82), Tavernier 2 (75), Mbeumo 2 (75, started); Haaland (C) 6 x2 = 12 (goal), Isak 2 (63), Barry 8 (goal, 2 bonus). Bench: Leno 2, Gomez 3, Diop 1, Davis 1 (bench 7).
 Reconciliation: 45 == picks entry_history; 828 == 783 + 45. PASS.
 Captain: Haaland 12 v best owned Gabriel 20 v template Haaland 12. Top scorer B.Fernandes (MUN) 16 v COV.
-Transfer: Hill 1 v Calafiori (did not check minutes) . Open to GW19.
+Transfer: Hill 1 v Calafiori 2 (60 min), -1 on the week. Open to GW19.
 Model check: XI with C predicted 58.8, actual 45. Bournemouth trio 4 points v HUL (h) (projected 14.7). Spearman not run.
 Field: 238,783 Free Hits (2.1% of 11.40M), 211,196 BB, 93,306 TC, 84,995 WC.
 **FH1 GW14 backtest (requested by the manager 11 Dec).** Re-ran caesar.py on mirror a525c41 + overrides e6f3024 (reproduced the 5 Dec table exactly: +5.6 / +4.6 / HOLD, FH +1.3). The engine's own FH squad (projected 62.3) scored **44** on actual GW14 points v our 45: Trafford, Silva, Hill, Muharemović, Justin, B.Fernandes 16, Tavernier, Gibbs-White, Manzambi, Haaland (C) 12, N.Jackson. Holding FH1 was right on the week by 1. The FH winners were the managers who captained B.Fernandes (32). Saved `state/fh_gw14_backtest.json`.

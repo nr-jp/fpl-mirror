@@ -45,13 +45,21 @@ HIT_COST = 4.0
 WC_HORIZON = 8
 WC_PREMIUM = 6.0         # WC fires when it beats the best non-chip branch by this over WC_HORIZON
 FH_PREMIUM = 10.0        # FH fires when GW+0 squad beats the current squad by this
-TC_THRESHOLD = 7.0       # floor: captain GW+0 xPts to spend TC (window test below must also pass)
+FH_STEP = {2: 6.0, 1: 3.0, 0: 0.0}   # stepped FH threshold by GWs left before the chip dies (adopted 5 Nov, built 18 Dec):
+                                     # 10 until the last-but-two GW of the set, then 6, 3, 0. Never let a chip expire.
+TC_THRESHOLD = 7.0      # floor: captain GW+0 xPts to spend TC (window test below must also pass)
 BB_THRESHOLD = 10.0      # floor: bench GW+0 xPts to spend BB (window test below must also pass)
 CHIP_WINDOW_SLACK = 0.5  # TC/BB fire only if this GW is within this of the best remaining GW before expiry (21 Sep)
 SET1_LAST_GW = 19        # set-1 chips die at the GW19 deadline; set 2 runs GW20-38
 K_SHRINK_RATE = 10.0     # games of prior weight on xG/xA rates
 GOAL_BLEND = 0.15        # weight on actual goals vs xG in the observed rate
 HOME_BASE, AWAY_BASE = 1.50, 1.20   # league-average expected goals, home / away team
+
+
+def fh_premium(gw):
+    """Stepped Free Hit threshold: FH_PREMIUM until the set's last-but-two GW, then FH_STEP by GWs left."""
+    last = SET1_LAST_GW if gw <= SET1_LAST_GW else 38
+    return FH_STEP.get(last - gw, FH_PREMIUM)
 
 
 # ----------------------------------------------------------------------------- data
@@ -445,7 +453,8 @@ def best_xi(pts, pos):
 
 
 # ----------------------------------------------------------------------- the gate
-def run_gate(D, models, XP, XP8, incumbents, sell, bank, fts, H, chips_left, wc_active=False):
+def run_gate(D, models, XP, XP8, incumbents, sell, bank, fts, H, chips_left, wc_active=False, gw=None):
+    gw = gw or D.nxt
     opt = Optimiser(D, models, XP, incumbents, sell, bank, H)
     hold = opt.solve(0)
     hold_val, hold_gw = opt.value_of(hold["squad"], hold["xi"], hold["cap"])
@@ -486,8 +495,11 @@ def run_gate(D, models, XP, XP8, incumbents, sell, bank, fts, H, chips_left, wc_
     if "freehit" in chips_left and not (wc and wc["fires"]):
         fsol = opt.solve(15, gw0_only=True)
         if fsol:
-            fv = sum(XP[i][0] for i in fsol["xi"]) + XP[fsol["cap"]][0]
-            fh = dict(chip="FH", D=fv - best_none["gw0"], gw0=fv, sol=fsol, fires=bool((fv - best_none["gw0"]) >= FH_PREMIUM))
+            # same per-GW measure as the branch rows (XI with C plus BENCH_W x bench), so the FH gain is
+            # like for like against best_none["gw0"] (18 Dec; before this the FH side carried no bench weight)
+            fv = sum(XP[i][0] for i in fsol["xi"]) + XP[fsol["cap"]][0] + BENCH_W * sum(XP[i][0] for i in fsol["squad"] if i not in fsol["xi"])
+            fh = dict(chip="FH", D=fv - best_none["gw0"], gw0=fv, sol=fsol, threshold=fh_premium(gw),
+                      fires=bool((fv - best_none["gw0"]) >= fh_premium(gw)))
     return dict(opt=opt, hold=hold, hold_val=hold_val, hold_gw=hold_gw, rows=sorted(rows, key=lambda r: -r["D"]),
                 best_none=best_none, wc=wc, fh=fh)
 
@@ -616,7 +628,7 @@ def main():
     FORCE_OUT[:] = resolve(a.force_out)
     if FORCE_IN or FORCE_OUT:
         print("PROBE: force in", [nm(models, i) for i in FORCE_IN], "force out", [nm(models, i) for i in FORCE_OUT])
-    G = run_gate(D, models, XP, XP8, incumbents, sell, bank, fts, H, chips_left, wc_active=wc_active)
+    G = run_gate(D, models, XP, XP8, incumbents, sell, bank, fts, H, chips_left, wc_active=wc_active, gw=gw)
 
     # ---- print
     ev = D.events[gw]
@@ -642,7 +654,7 @@ def main():
         print(f"  IN {', '.join(nm(models, i) for i in w['in_'])}\n  OUT {', '.join(nm(models, i) for i in w['out'])}\n  ITB {w['sol']['bank']} | C {nm(models, w['sol']['cap'])}")
     if G["fh"]:
         f = G["fh"]
-        print(f"\nFREE HIT: GW+0 gain {f['D']:+.1f} (threshold {FH_PREMIUM}) -> {'FIRE' if f['fires'] else 'HOLD'}")
+        print(f"\nFREE HIT: GW+0 gain {f['D']:+.1f} (threshold {f['threshold']:.0f}, stepped: {FH_PREMIUM:.0f} -> {FH_STEP[2]:.0f} -> {FH_STEP[1]:.0f} -> {FH_STEP[0]:.0f} over the last three GWs of the set) -> {'FIRE' if f['fires'] else 'HOLD'}")
     # captain / TC / BB on the best branch
     # on an active WC the executed squad is the working squad; swaps are the analyst's call from the table
     best = G["wc"] if (G["wc"] and G["wc"]["fires"]) else G["best_none"]
@@ -673,6 +685,25 @@ def main():
           f"   BB: bench {bench0:.1f} (floor {BB_THRESHOLD}; window max GW{bb_max[0]} {bb_max[3]:.1f}) -> {'SPEND' if bb_ok else 'hold'}"
           f"{'   (one chip per GW: WC/FH already in play)' if chip_this_gw else ''}")
     print(f"CHIP WINDOW GW{gw}-{last_gw} (current squad, captain xPts / bench xPts): " + " ".join(f"{r[0]}:{r[2]:.1f}/{r[3]:.1f}" for r in win))
+    # FH window (18 Dec): for every GW left before the chip dies, the gain of a one-week 15-man re-pick over the
+    # current squad in that GW (both measured as XI with C plus BENCH_W x bench, as the branch rows are). Approximate for later weeks (the squad will change), but it says which week the
+    # stepped threshold is likely to spend the chip on. Only while an FH is unspent and no other chip is in play.
+    fh_win = []
+    if "freehit" in chips_left and not wc_active:
+        for w in range(Hw):
+            XPw1 = {i: XPw[i][w:w + 1] for i in XPw}
+            optw = Optimiser(D, models, XPw1, incumbents, sell, bank, 1)
+            solw = optw.solve(15, gw0_only=True)
+            if not solw:
+                continue
+            fvw = sum(XPw1[i][0] for i in solw["xi"]) + XPw1[solw["cap"]][0] + BENCH_W * sum(XPw1[i][0] for i in solw["squad"] if i not in solw["xi"])
+            pw = {i: XPw[i][w] for i in sq}
+            xiw = best_xi(pw, {i: models[i]["pos"] for i in sq})
+            cvw = sum(pw[i] for i in xiw) + max(pw[i] for i in xiw) + BENCH_W * sum(pw[i] for i in sq if i not in xiw)
+            fh_win.append((gw + w, fvw - cvw, fh_premium(gw + w)))
+        if fh_win:
+            print(f"FH WINDOW GW{gw}-{last_gw} (one-week re-pick minus current squad XI, both with C; threshold in brackets): "
+                  + " ".join(f"{g}:{d:+.1f}[{t:.0f}]" for g, d, t in fh_win))
     print("XI: " + ", ".join(f"{nm(models, i)} {pts0[i]:.1f}" for i in sorted(xi0, key=lambda i: (list(SQUAD).index(models[i]['pos']), -pts0[i]))))
     print("Bench: " + ", ".join(f"{nm(models, i)} {pts0[i]:.1f}" for i in sorted([i for i in sq if i not in xi0], key=lambda i: (models[i]['pos'] != 'GK', -pts0[i]))))
     # on an active WC, also print the XI / captain / bench for every swap row so the analyst
@@ -711,7 +742,11 @@ def main():
                                                      squad=[models[i]["name"] for i in G["wc"]["sol"]["squad"]],
                                                      in_=[models[i]["name"] for i in G["wc"]["in_"]],
                                                      out=[models[i]["name"] for i in G["wc"]["out"]], bank=G["wc"]["sol"]["bank"]),
-                   fh=None if not G["fh"] else dict(D=G["fh"]["D"], fires=G["fh"]["fires"]),
+                   fh=None if not G["fh"] else dict(D=G["fh"]["D"], threshold=G["fh"]["threshold"], fires=G["fh"]["fires"],
+                                                     squad=[models[i]["name"] for i in G["fh"]["sol"]["squad"]],
+                                                     xi=[models[i]["name"] for i in G["fh"]["sol"]["xi"]],
+                                                     cap=models[G["fh"]["sol"]["cap"]]["name"], gw0=G["fh"]["gw0"]),
+                   fh_window=[dict(gw=g, D=float(d), threshold=t) for g, d, t in fh_win],
                    captain=[dict(name=models[i]["name"], xp=pts0[i], own=models[i]["own"]) for i in caps],
                    xi=[models[i]["name"] for i in xi0],
                    branch_xi=branch_xi,

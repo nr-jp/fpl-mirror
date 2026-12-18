@@ -3,13 +3,13 @@
  "391": {
   "p_start_next": 0.6,
   "p_start_later": 0.6,
-  "note": "Gvardiol (MCI): 45, 12 (sub) and 90 minutes in GW10-12; every predicted XI v LEE starts him at left-back (SI, Racing Post, Stats Zone, 1 Dec) but he shares with O'Reilly. Not ours. Reviewed 1 Dec."
+  "note": "Gvardiol (MCI): WhoScored predicted XI v HUL starts him at left-back; shares with O'Reilly. Not ours. Reviewed 18 Dec."
  },
  "12": {
   "p_start_next": 0.0,
   "p_start_later": 0.0,
-  "out_until_gw": 17,
-  "note": "Saka (ARS): thigh. FPL 20 Nov 'Expected back 20 Dec' (GW17). Arteta 20 Nov: 'looks like it's going to be an eight-week injury'. Not ours (sold GW9). Set 30 Oct, reviewed 21 Nov."
+  "out_until_gw": 18,
+  "note": "Saka (ARS): thigh. FPL 18 Dec 'Expected back 27 Dec' (GW18). Not ours (sold GW9). Set 30 Oct, reviewed 18 Dec."
  },
  "173": {
   "p_start_next": 0.6,
@@ -22,8 +22,8 @@
   "note": "Konsa (ARS): 90 v MCI GW12; six of eight predicted XIs at BRE start him; Saliba due first minutes 'in the next few matches', likely off the bench first (Brit Brief 1 Dec). Not ours. Reviewed 1 Dec."
  },
  "427": {
-  "p_start_next": 0.85,
-  "p_start_later": 0.8,
-  "note": "Mbeumo (MUN): back in the XI GW14 v COV (75 min) after two benchings under Pochettino. One start back, so not 1.0 yet. Ours. Reviewed 11 Dec."
+  "p_start_next": 0.9,
+  "p_start_later": 0.9,
+  "note": "Mbeumo (MUN): started GW14 (75) and GW15 (90) after two benchings under Pochettino; every predicted XI at ARS starts him (WhoScored 18 Dec). Sold GW15. Reviewed 18 Dec."
  }
 }

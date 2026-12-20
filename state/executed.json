@@ -1,6 +1,6 @@
 {
  "_doc": "What the manager has actually executed for the UPCOMING gameweek. The FPL API does not expose upcoming-GW transfers or an active chip until the deadline passes, so every session reads this file before deciding whether an instruction is still pending. Written by the analyst from the manager's confirmation. Clear after the deadline passes and the mirror's entry data catches up.",
- "gw": 16,
+ "gw": 17,
  "pending_instruction": "none",
- "note": "Cleared to gw 16 on 18 Dec. GW15 verified: Gibbs-White (NFO) 8.0 in for Mbeumo (MUN) 7.7 at 20:18 UTC 11 Dec, 1 FT, no hit, no chip, 65 points, bench 3. Manager set his own XI (Tavernier in, Barry benched, Tavernier VC). FTs for GW16: 1. ITB 0.0."
+ "note": "Cleared to gw 17 on 20 Dec. GW16 verified from picks/gw16.json: HOLD executed (0 transfers), XI as instructed, Haaland (C), 88 points provisional (bonus not added), bench 12. FTs for GW17: 2. ITB 0.0. GW17 mid-GW run (20 Dec): provisional HOLD, roll to 3 FTs."
 }

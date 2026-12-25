@@ -1,6 +1,6 @@
 {
  "_doc": "What the manager has actually executed for the UPCOMING gameweek. The FPL API does not expose upcoming-GW transfers or an active chip until the deadline passes, so every session reads this file before deciding whether an instruction is still pending. Written by the analyst from the manager's confirmation. Clear after the deadline passes and the mirror's entry data catches up.",
  "gw": 17,
- "pending_instruction": "none",
- "note": "Cleared to gw 17 on 20 Dec. GW16 verified from picks/gw16.json: HOLD executed (0 transfers), XI as instructed, Haaland (C), 88 points provisional (bonus not added), bench 12. FTs for GW17: 2. ITB 0.0. GW17 mid-GW run (20 Dec): provisional HOLD, roll to 3 FTs."
+ "pending_instruction": "GW17: HOLD (roll to 3 FTs), no chip, Haaland (C), Gibbs-White (VC)",
+ "note": "GW16 FINAL 87 (bonus locked). GW17 deadline session 25 Dec: HOLD confirmed. XI 3-4-3 Trafford; Gabriel, Silva, Hill; Gibbs-White, Groß, Wirtz, Gomez; Haaland (C), Isak, Barry. Bench Tavernier, Diop, Davis, GK Leno. FTs 2, ITB 0.0. Not yet confirmed by the manager; no transfer to make."
 }

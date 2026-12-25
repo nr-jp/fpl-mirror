@@ -9,7 +9,7 @@
   "p_start_next": 0.0,
   "p_start_later": 0.0,
   "out_until_gw": 18,
-  "note": "Saka (ARS): thigh. FPL 18 Dec 'Expected back 27 Dec' (GW18). Not ours (sold GW9). Set 30 Oct, reviewed 18 Dec."
+  "note": "Saka (ARS): thigh. FPL 25 Dec 'Expected back 30 Dec' (GW18); Arteta: back in training end of the week if all goes to plan. Not ours. Reviewed 25 Dec."
  },
  "173": {
   "p_start_next": 0.6,
@@ -25,5 +25,10 @@
   "p_start_next": 0.9,
   "p_start_later": 0.9,
   "note": "Mbeumo (MUN): started GW14 (75) and GW15 (90) after two benchings under Pochettino; every predicted XI at ARS starts him (WhoScored 18 Dec). Sold GW15. Reviewed 18 Dec."
+ },
+ "411": {
+  "p_start_next": 0.92,
+  "p_start_later": 0.92,
+  "note": "Haaland (MCI): Maresca 23 Dec 'We need to think to give him some rest, for sure'. Fit, 16 of 16 league starts, every predicted XI found at NEW starts him (Racing Post, Sports Mole, 101GG, Standard, False 9). Rest game not named. Set 25 Dec; review for EVE (a) 29 Dec."
  }
 }

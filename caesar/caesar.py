@@ -562,7 +562,7 @@ def main():
             b = buy[i]
         else:
             b = (e["now_cost"] - e["cost_change_start"]) / 10.0
-        sell[i] = round(b + math.floor(max(0.0, now - b) * 10 / 2) / 10, 1) if now > b else now
+        sell[i] = round(b + (int(round((now - b) * 10)) // 2) / 10, 1) if now > b else now   # integer tenths: the float floor made 8.1 - 7.5 a 0.2 half-rise (28 Dec)
     last = hist["current"][-1]
     bank = a.bank if a.bank is not None else last["bank"] / 10.0
     # free transfers: 1 + carried; derive from history (transfers made vs available), cap 5
@@ -614,7 +614,7 @@ def main():
                 e = D.el[i]
                 now = e["now_cost"] / 10.0
                 b = float(purch.get(nm(models, i), purch.get(models[i]["name"], now)))
-                sell[i] = round(b + math.floor(max(0.0, now - b) * 10 / 2) / 10, 1) if now > b else now
+                sell[i] = round(b + (int(round((now - b) * 10)) // 2) / 10, 1) if now > b else now   # integer tenths: the float floor made 8.1 - 7.5 a 0.2 half-rise (28 Dec)
             if a.bank is None:
                 bank = float(X.get("bank", bank))
             chip = (X.get("chip") or "none").lower()

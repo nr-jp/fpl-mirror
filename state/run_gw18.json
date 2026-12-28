@@ -1,0 +1,303 @@
+{
+ "gw": 18,
+ "horizon": 6,
+ "fts": 3,
+ "bank": 0.0,
+ "chips_left": [
+  "freehit"
+ ],
+ "hold_val": 293.2704441553049,
+ "rows": [
+  {
+   "chip": "NONE",
+   "moves": 3,
+   "hits": 0.0,
+   "D": 1.3242716789359061,
+   "gw0": 57.380267832049164,
+   "in_": [
+    "De Cuyper",
+    "Szoboszlai",
+    "Tzolakis"
+   ],
+   "out": [
+    "Gabriel",
+    "Gomez",
+    "Leno"
+   ],
+   "cap": "Haaland",
+   "bank": 0.2
+  },
+  {
+   "chip": "NONE",
+   "moves": 2,
+   "hits": 0.0,
+   "D": 1.1480967267467235,
+   "gw0": 57.25365849630566,
+   "in_": [
+    "De Cuyper",
+    "Szoboszlai"
+   ],
+   "out": [
+    "Gabriel",
+    "Gomez"
+   ],
+   "cap": "Haaland",
+   "bank": 0.4
+  },
+  {
+   "chip": "NONE",
+   "moves": 1,
+   "hits": 0.0,
+   "D": 0.08027116966179615,
+   "gw0": 57.208648324027266,
+   "in_": [
+    "De Cuyper"
+   ],
+   "out": [
+    "Hill"
+   ],
+   "cap": "Haaland",
+   "bank": 0.1
+  },
+  {
+   "chip": "NONE",
+   "moves": 0,
+   "hits": 0.0,
+   "D": 0.0,
+   "gw0": 57.433428725497606,
+   "in_": [],
+   "out": [],
+   "cap": "Haaland",
+   "bank": 0.0
+  },
+  {
+   "chip": "NONE",
+   "moves": 4,
+   "hits": 4.0,
+   "D": -2.382027752987108,
+   "gw0": 57.43363216117303,
+   "in_": [
+    "De Cuyper",
+    "Szoboszlai",
+    "O'Nien",
+    "Tzolakis"
+   ],
+   "out": [
+    "Gabriel",
+    "Gomez",
+    "Leno",
+    "Davis"
+   ],
+   "cap": "Haaland",
+   "bank": 0.2
+  }
+ ],
+ "wc": null,
+ "fh": {
+  "D": 1.95276142023733,
+  "threshold": 3.0,
+  "fires": false,
+  "squad": [
+   "Gabriel",
+   "\u00d8degaard",
+   "Hill",
+   "Tavernier",
+   "Gomez",
+   "Diop",
+   "Muharemovi\u0107",
+   "Calvert-Lewin",
+   "Isak",
+   "Trafford",
+   "Haaland",
+   "Gibbs-White",
+   "Silva",
+   "Tzolakis",
+   "Ahoka"
+  ],
+  "xi": [
+   "Gabriel",
+   "\u00d8degaard",
+   "Hill",
+   "Tavernier",
+   "Muharemovi\u0107",
+   "Calvert-Lewin",
+   "Isak",
+   "Trafford",
+   "Haaland",
+   "Gibbs-White",
+   "Silva"
+  ],
+  "cap": "Haaland",
+  "gw0": 59.333029252286494
+ },
+ "fh_window": [
+  {
+   "gw": 18,
+   "D": 1.95276142023733,
+   "threshold": 3.0
+  },
+  {
+   "gw": 19,
+   "D": 0.7715969416648534,
+   "threshold": 0.0
+  }
+ ],
+ "captain": [
+  {
+   "name": "Haaland",
+   "xp": 5.564132765207367,
+   "own": 0.7909999999999999
+  },
+  {
+   "name": "Tavernier",
+   "xp": 4.91454889882488,
+   "own": 0.29600000000000004
+  },
+  {
+   "name": "Trafford",
+   "xp": 4.874668405574886,
+   "own": 0.115
+  },
+  {
+   "name": "Isak",
+   "xp": 4.750814678124929,
+   "own": 0.19
+  }
+ ],
+ "xi": [
+  "Trafford",
+  "Silva",
+  "Hill",
+  "De Cuyper",
+  "Tavernier",
+  "Gibbs-White",
+  "Haaland",
+  "Isak",
+  "Gro\u00df",
+  "Szoboszlai",
+  "Wirtz"
+ ],
+ "branch_xi": [],
+ "squad_xp": {
+  "Trafford": [
+   4.87,
+   4.67,
+   3.78,
+   4.62,
+   4.26,
+   4.96
+  ],
+  "Hill": [
+   4.43,
+   4.42,
+   3.41,
+   5.06,
+   4.1,
+   4.87
+  ],
+  "Gabriel": [
+   4.75,
+   4.95,
+   3.97,
+   4.75,
+   4.59,
+   3.94
+  ],
+  "Silva": [
+   4.58,
+   4.56,
+   3.45,
+   5.28,
+   4.19,
+   5.06
+  ],
+  "Gro\u00df": [
+   4.29,
+   5.33,
+   4.97,
+   4.9,
+   4.32,
+   4.74
+  ],
+  "Wirtz": [
+   4.02,
+   5.26,
+   4.65,
+   5.49,
+   4.84,
+   4.93
+  ],
+  "Gibbs-White": [
+   4.66,
+   4.99,
+   4.76,
+   4.3,
+   4.45,
+   4.81
+  ],
+  "Gomez": [
+   3.85,
+   4.62,
+   4.36,
+   4.29,
+   3.85,
+   4.19
+  ],
+  "Haaland": [
+   5.56,
+   5.99,
+   6.13,
+   6.16,
+   5.97,
+   5.28
+  ],
+  "Isak": [
+   4.75,
+   5.76,
+   5.1,
+   6.08,
+   5.42,
+   5.4
+  ],
+  "Barry": [
+   3.63,
+   3.68,
+   4.16,
+   4.06,
+   4.04,
+   3.61
+  ],
+  "Leno": [
+   2.9,
+   3.09,
+   3.58,
+   3.24,
+   3.33,
+   2.72
+  ],
+  "Tavernier": [
+   4.91,
+   4.83,
+   4.06,
+   5.48,
+   4.41,
+   5.25
+  ],
+  "Diop": [
+   2.74,
+   2.31,
+   3.49,
+   2.28,
+   3.37,
+   2.44
+  ],
+  "Davis": [
+   2.52,
+   1.98,
+   3.38,
+   2.0,
+   3.2,
+   2.18
+  ]
+ }
+}

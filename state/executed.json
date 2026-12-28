@@ -1,6 +1,6 @@
 {
  "_doc": "What the manager has actually executed for the UPCOMING gameweek. The FPL API does not expose upcoming-GW transfers or an active chip until the deadline passes, so every session reads this file before deciding whether an instruction is still pending. Written by the analyst from the manager's confirmation. Clear after the deadline passes and the mirror's entry data catches up.",
- "gw": 17,
- "pending_instruction": "GW17: HOLD (roll to 3 FTs), no chip, Haaland (C), Gibbs-White (VC)",
- "note": "GW16 FINAL 87 (bonus locked). GW17 deadline session 25 Dec: HOLD confirmed. XI 3-4-3 Trafford; Gabriel, Silva, Hill; Gibbs-White, Groß, Wirtz, Gomez; Haaland (C), Isak, Barry. Bench Tavernier, Diop, Davis, GK Leno. FTs 2, ITB 0.0. Not yet confirmed by the manager; no transfer to make."
+ "gw": 18,
+ "pending_instruction": "GW18: HOLD (roll to 4 FTs), no chip, Haaland (C), Tavernier (VC). If Haaland is reported benched before the deadline: FREE HIT, see note.",
+ "note": "GW17 FINAL 46. GW18 called 28 Dec. XI 3-5-2 Trafford; Gabriel, Silva, Hill; Tavernier, Gibbs-White, Groß, Wirtz, Gomez; Haaland (C), Isak. Bench Barry, Diop, Davis, GK Leno. FTs 3, ITB 0.0. Contingency FH squad: Trafford, Tzolakis; Gabriel, Hill, Silva, Muharemović, Hall; B.Fernandes (C), Ødegaard, Tavernier (VC), Gibbs-White, Gomez (BHA); Isak, Calvert-Lewin, N.Jackson. Not yet confirmed by the manager."
 }

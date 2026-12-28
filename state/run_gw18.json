@@ -94,7 +94,7 @@
  ],
  "wc": null,
  "fh": {
-  "D": 1.95276142023733,
+  "D": 1.9841901450000563,
   "threshold": 3.0,
   "fires": false,
   "squad": [
@@ -103,13 +103,13 @@
    "Hill",
    "Tavernier",
    "Gomez",
-   "Diop",
    "Muharemovi\u0107",
    "Calvert-Lewin",
    "Isak",
    "Trafford",
    "Haaland",
    "Gibbs-White",
+   "O'Nien",
    "Silva",
    "Tzolakis",
    "Ahoka"
@@ -128,12 +128,12 @@
    "Silva"
   ],
   "cap": "Haaland",
-  "gw0": 59.333029252286494
+  "gw0": 59.36445797704922
  },
  "fh_window": [
   {
    "gw": 18,
-   "D": 1.95276142023733,
+   "D": 1.9841901450000563,
    "threshold": 3.0
   },
   {

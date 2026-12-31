@@ -100,6 +100,9 @@ class Data:
         hist = self._j(f"{base}/history.json")
         transfers = self._j(f"{base}/transfers.json")
         picks_gw = self.cur
+        # a Free Hit squad lasts one GW: the squad that comes back is the one from the GW before (31 Dec)
+        if any(c["name"] == "freehit" and c["event"] == self.cur for c in hist.get("chips", [])):
+            picks_gw = self.cur - 1
         picks = self._j(f"{base}/picks/gw{picks_gw}.json")
         return hist, transfers, picks
 

@@ -8,8 +8,8 @@
  "12": {
   "p_start_next": 0.0,
   "p_start_later": 0.5,
-  "out_until_gw": 19,
-  "note": "Saka (ARS): thigh. FPL 28 Dec 'Expected back 2 Jan' (GW19). Not ours. Reviewed 28 Dec."
+  "out_until_gw": 20,
+  "note": "Saka (ARS): thigh, not back in full training, out or bench at best v IPS (Squawka, arsenalcore 31 Dec). Not ours. Reviewed 31 Dec."
  },
  "173": {
   "p_start_next": 0.6,
@@ -27,13 +27,28 @@
   "note": "Mbeumo (MUN): started GW14 (75) and GW15 (90) after two benchings under Pochettino; every predicted XI at ARS starts him (WhoScored 18 Dec). Sold GW15. Reviewed 18 Dec."
  },
  "411": {
-  "p_start_next": 0.75,
+  "p_start_next": 0.95,
   "p_start_later": 0.92,
-  "note": "Haaland (MCI): Maresca 28 Dec 'We need to think about resting players for sure because they cannot play every game', Semenyo fit and 'hopefully we can give him chances as a striker' (Standard, BBC). Not named as rested; fit, 17 of 17 league starts; the predicted XIs found at EVE all start him. A judgment, not a report. At .65 or lower FH1 fires. Set 28 Dec, review for GW19."
+  "note": "Haaland (MCI): started both festive games (90, 90) after the rest talk; Maresca 31 Dec indicates he has time to recover and start v TOT (h) Sun 3 Jan (Yahoo). Set 31 Dec, remove after GW19."
+ },
+ "68": {
+  "p_start_next": 0.5,
+  "p_start_later": 0.7,
+  "note": "Tavernier (BOU): benched at CRY GW18 (27 min), Rose did not explain; FFS 'tight turnarounds and a dip in form'. Sports Mole's XI v AVL leaves him out (Rayan, Kroupi, Kluivert; Brooks scored off the bench). Second benching since GW13. Set 31 Dec."
+ },
+ "60": {
+  "p_start_next": 0.75,
+  "p_start_later": 1.0,
+  "note": "Hill (BOU): head cut at CRY, off at 44. Rose: 'not even a concussion', 'if it's up to him, he will play', to be assessed for AVL Sat. FPL 75%. Set 31 Dec, remove after GW19."
+ },
+ "249": {
+  "p_start_next": 0.4,
+  "p_start_later": 0.5,
+  "note": "Barry (EVE): benched v MCI GW18 (11 min), Moyes pointed about the players he took out and praised Johnson up front. Bench slot for us. Set 31 Dec."
  },
  "366": {
-  "p_start_next": 0.88,
+  "p_start_next": 0.95,
   "p_start_later": 0.95,
-  "note": "Wirtz (LIV): illness, bench at HUL (19 min), could not train on 25 Dec. Expected back v AVL (Rotowire, Brit Brief), in most predicted XIs. Set 28 Dec, remove after GW18 if he starts."
+  "note": "Wirtz (LIV): the GW17 bench was illness; started GW18 (90, goal, two assists, 16 points); in every predicted XI v COV. The minutes layer still reads the bench as a doubt (lesson 30). Set 31 Dec."
  }
 }

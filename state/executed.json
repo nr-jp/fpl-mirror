@@ -1,6 +1,6 @@
 {
  "_doc": "What the manager has actually executed for the UPCOMING gameweek. The FPL API does not expose upcoming-GW transfers or an active chip until the deadline passes, so every session reads this file before deciding whether an instruction is still pending. Written by the analyst from the manager's confirmation. Clear after the deadline passes and the mirror's entry data catches up.",
- "gw": 18,
- "pending_instruction": "GW18 (revised 28 Dec after the manager's challenge): FREE HIT. OUT Wirtz, Groß, Barry, Davis. IN Ødegaard (ARS), Ahoka (SUN), Calvert-Lewin (LEE), Muharemović (LEE). Haaland (C), Tavernier (VC). Supersedes the HOLD issued earlier the same day.",
- "note": "GW17 FINAL 46. FH XI 4-3-3: Trafford; Gabriel, Silva, Hill, Muharemović; Tavernier, Ødegaard, Gibbs-White; Haaland (C), Isak, Calvert-Lewin. Bench Gomez (BHA), Ahoka, Diop, GK Leno. Cost 99.9 of 100.2. FTs stay 3 for GW19. If Haaland is credibly reported benched before the deadline: Haaland -> N.Jackson (AVL), Ahoka -> B.Fernandes (MUN), B.Fernandes (C). Not yet confirmed by the manager; do not add a chip or purchase map here until he confirms."
+ "gw": 19,
+ "pending_instruction": "GW19 (31 Dec): 3 FTs, no hit, no chip. OUT Gabriel (ARS), Tavernier (BOU), Barry (EVE). IN De Cuyper (BHA) 5.9, Szoboszlai (LIV) 6.9, N.Jackson (AVL) 7.0. ITB 0.3. Haaland (C), Isak (VC).",
+ "note": "GW18 FINAL 49 on FH1 (the HOLD XI would have scored 57). Squad reverted to the GW17 fifteen. XI 3-5-2: Trafford; De Cuyper, Silva, Hill; Wirtz, Szoboszlai, Groß, Gibbs-White, Gomez; Haaland (C), Isak. Bench N.Jackson, Diop, Davis, GK Leno. Not yet confirmed by the manager; do not add a purchase map here until he confirms."
 }

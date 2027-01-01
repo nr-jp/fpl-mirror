@@ -1186,3 +1186,14 @@ ts,id,web_name,team,status_from,status_to,chance_from,chance_to,news_from,news_t
 2026-12-31T16:18:49Z,72,Gannon-Doak,BOU,a,i,100,0,,Concussion - Expected back 5 Jan,2026-12-31T16:00:06.890055Z
 2026-12-31T18:41:40Z,643,Chilwell,CRY,d,i,50,0,Calf injury - 50% chance of playing,Calf injury - Expected back 24 Jan,2026-12-20T16:00:07.509779Z
 2026-12-31T18:41:40Z,644,Timber,CRY,i,d,0,50,Ankle injury - Expected back 2 Jan,Ankle injury - 50% chance of playing,2026-12-18T15:00:07.016936Z
+2027-01-01T20:27:07Z,77,Adli,BOU,a,d,100,75,,Illness - 75% chance of playing,2027-01-01T16:30:06.937651Z
+2027-01-01T20:27:07Z,280,Coyle,HUL,d,a,75,100,Concussion - 75% chance of playing,,2026-12-23T12:00:06.636171Z
+2027-01-01T20:27:07Z,576,Stroud,HUL,i,d,0,50,Calf injury - Unknown return date,Calf injury - 50% chance of playing,2026-12-03T16:30:05.584185Z
+2027-01-01T20:27:07Z,267,Lukić,IPS,d,d,75,50,Unspecified injury - 75% chance of playing,Hamstring injury - 50% chance of playing,2026-12-30T22:00:06.659890Z
+2027-01-01T20:27:07Z,356,Virgil,LIV,d,d,50,25,Knee injury - 50% chance of playing,Knee injury - 25% chance of playing,2026-12-10T07:00:06.082425Z
+2027-01-01T20:27:07Z,358,Kerkez,LIV,a,d,100,75,,Illness - 75% chance of playing,2027-01-01T16:30:07.225323Z
+2027-01-01T20:27:07Z,371,Gravenberch,LIV,i,d,0,50,Foot injury - Unknown return date,Foot injury - 50% chance of playing,2026-11-03T17:00:09.626695Z
+2027-01-01T20:27:07Z,483,Ndoye,NFO,d,d,25,25,Thigh injury - 25% chance of playing,Hip injury - 25% chance of playing,2026-12-30T20:00:07.158787Z
+2027-01-01T20:27:07Z,541,Meunier,SUN,d,d,25,50,Muscular injury - 25% chance of playing,Muscular injury - 50% chance of playing,2026-12-26T20:30:06.863910Z
+2027-01-01T20:27:07Z,547,Mundle,SUN,i,d,0,50,Knee injury - Expected back 2 Jan,Knee injury - 50% chance of playing,2026-09-09T14:00:08.462705Z
+2027-01-01T20:27:07Z,548,Rigg,SUN,d,d,50,75,Unspecified injury - 50% chance of playing,Unspecified injury - 75% chance of playing,2026-12-17T06:00:06.941588Z
